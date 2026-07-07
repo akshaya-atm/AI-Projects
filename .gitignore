@@ -1,0 +1,13 @@
+.vscode/
+.out/
+.bin/
+.env
+.env.*
+!.env.example
+target/
+*.class
+
+.DS_Store
+__MACOSX/
+*.iml
+.idea/
